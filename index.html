@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bán hàng lưu niệm</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="position-relative text-dark" id="dau">
+        <h1>Bán hàng lưu niệm</h1>
+        <nav aria-label="Điều hướng chính">
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#noibat">Sản phẩm</a></li>
+                <li><a href="#gioithieu">Giới thiệu</a></li>
+                <li><a href="#lienhe">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div class="giohang-bar">
+            <span>SL: <strong id="soluong">0</strong></span>
+            <span>Tổng: <strong id="tongtien">0₫</strong></span>
+            <button type="button" id="xoa">Xóa</button>
+        </div>
+    </header>
+
+    <main id="than">
+        <section id="gioithieu">
+            <h2>Giới thiệu</h2>
+            <p>Chào mừng đến với cửa hàng bán hàng lưu niệm của chúng tôi! Chúng tôi cung cấp các sản phẩm độc đáo và chất lượng cao để làm quà tặng hoặc trang trí cho ngôi nhà của bạn.</p>
+        </section>
+
+        <section id="noibat">
+            <h2>Sản phẩm</h2>
+            <div class="danhsach">
+                <article class="sanpham" data-price="100000">
+                    <span class="nhan hot">HOT</span>
+                    <img src="assets/item-1.svg" alt="Sản phẩm 1">
+                    <h3>Tên sản phẩm 1</h3>
+                    <p>Mô tả sản phẩm 1</p>
+                    <span class="price">100.000₫</span>
+                    <div class="datnut">
+                        <button type="button" class="giohang">thêm vào giỏ hàng</button>
+                        <button type="button" class="mua">mua ngay</button>
+                    </div>
+                </article>
+
+                <article class="sanpham" data-id="sp-2" data-name="Tên sản phẩm 2" data-price="100000">
+                    <span class="nhan hot">HOT</span>
+                    <img src="assets/item-2.svg" alt="Sản phẩm 2">
+                    <h3>Tên sản phẩm 2</h3>
+                    <p>Mô tả sản phẩm 2</p>
+                    <span class="price">100.000₫</span>
+                    <div class="datnut">
+                        <button type="button" class="giohang">thêm vào giỏ hàng</button>
+                        <button type="button" class="mua">mua ngay</button>
+                    </div>
+                </article>
+
+                <article class="sanpham" data-price="100000">
+                    <span class="nhan hot">HOT</span>
+                    <img src="assets/item-3.svg" alt="Sản phẩm 3">
+                    <h3>Tên sản phẩm 3</h3>
+                    <p>Mô tả sản phẩm 3</p>
+                    <span class="price">100.000₫</span>
+                    <div class="datnut">
+                        <button type="button" class="giohang">thêm vào giỏ hàng</button>
+                        <button type="button" class="mua">mua ngay</button>
+                    </div>
+                </article>
+
+                <article class="sanpham"  data-price="100000">
+                    <span class="nhan hot">HOT</span>
+                    <img src="assets/item-4.svg" alt="Sản phẩm 4">
+                    <h3>Tên sản phẩm 4</h3>
+                    <p>Mô tả sản phẩm 4</p>
+                    <span class="price">100.000₫</span>
+                    <div class="datnut">
+                        <button type="button" class="giohang">thêm vào giỏ hàng</button>
+                        <button type="button" class="mua">mua ngay</button>
+                    </div>
+                </article>
+
+                <article class="sanpham" data-price="100000">
+                    <span class="nhan hot">HOT</span>
+                    <img src="assets/item-5.svg" alt="Sản phẩm 5">
+                    <h3>Tên sản phẩm 5</h3>
+                    <p>Mô tả sản phẩm 5</p>
+                    <span class="price">100.000₫</span>
+                    <div class="datnut">
+                        <button type="button" class="giohang">thêm vào giỏ hàng</button>
+                        <button type="button" class="mua">mua ngay</button>
+                    </div>
+                </article>
+
+                <article class="sanpham"  data-price="100000">
+                    <span class="nhan hot">HOT</span>
+                    <img src="assets/item-6.svg" alt="Sản phẩm 6">
+                    <h3>Tên sản phẩm 6</h3>
+                    <p>Mô tả sản phẩm 6</p>
+                    <span class="price">100.000₫</span>
+                    <div class="datnut">
+                        <button type="button" class="giohang">thêm vào giỏ hàng</button>
+                        <button type="button" class="mua">mua ngay</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="lienhe">
+        <!-- Chân trang -->
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
