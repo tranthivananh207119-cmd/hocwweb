@@ -3,7 +3,21 @@
     grid-template-columns: repeat(3, 1fr);
     justify-content: center;
 }
+.giohang-bar {
+    position: absolute;
+          /* hoặc bottom: 16px nếu là thanh dưới */
+    right: 0;        /* đổi từ left: 0 sang right: 0 */
+    
+}
+#lienhe {
+    background-color: aquamarine;
+}
 #dau{
+    position: relative;
+    width: 100%;
+  height: 260px;
+    background-image: url("assets/item-6.svg");
+     position: relative;
     width: 100%;
   height: 260px;
     background-image: url("assets/item-6.svg");
@@ -19,9 +33,9 @@
     margin : 20px;
 }
 .sanpham img{
-    width: cover;
-    height: cover;
-    object-fit: contain;
+    width: auto;
+    height: auto;
+    object-fit: cover;
     border-radius: 15px;
     margin: 20px;
 }.datnut {
@@ -55,6 +69,28 @@
     background-color: red;
 
 }
+.gui{
+    background-color: rgb(195, 195, 211);
+    display: flex;
+    flex-direction: column;
+    max-width:400px;
+    margin:auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+#guinoidung {
+    margin: 20px;
+    color:blue;
+    background-color:rgb(66, 226, 205);
+}
+.menu-box {
+    display: none;
+    flex-direction: column;
+    background-color: rgb(253, 254, 255);
+}
+.menu-box.show {
+    display: flex;
+}
 @media (max-width:900px){
 
     .danhsach {
@@ -62,10 +98,10 @@
     grid-template-columns: repeat(2, 1fr);
     justify-content: center;}
 }
-@media (max-width:445px){
-
-    .danhsach {
-    display: grid;
-    grid-template-columns: repeat(1 ,1fr);
-    justify-content: center;}
-}
+@media (max-width:600px){
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 360px;
+}}

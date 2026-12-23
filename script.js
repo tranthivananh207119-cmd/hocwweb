@@ -29,3 +29,19 @@ btnXoa.addEventListener("click", () => {
     tongTien = 0;
     capNhat();
 });
+//phần form của t
+const orderForm = document.getElementById("guinoidung");
+
+orderForm.addEventListener("submit", (event) => {
+    event.preventDefault(); // chặn reload trang
+    const data = Object.fromEntries(new FormData(orderForm));
+    console.log("Dữ liệu form:", data);
+});
+//đây là 
+
+const btnMenu = document.getElementById("btn-menu");
+const menuBox = document.getElementById("menu-box");
+
+btnMenu.addEventListener("click", () => {
+    menuBox.classList.toggle("show");
+});
